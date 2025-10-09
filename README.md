@@ -1,6 +1,6 @@
-# VueMangoFusion
+# Demirkan's Bar
 
-This template should help get you started developing with Vue 3 in Vite.
+<img width="669" height="395" alt="image" src="https://github.com/user-attachments/assets/b041cf35-300d-4ae9-843d-c08834b0f84b" />
 
 ## Recommended IDE Setup
 
